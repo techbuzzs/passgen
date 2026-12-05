@@ -9,10 +9,11 @@ export const themes = {
 export type Theme = keyof typeof themes;
 
 export const APP_CONFIG = {
-  APP_ID: "starter",
-  APP_SLUG: "focus-planner",
-  APP_NAME: "Focus Planner",
-  APP_SHORT_NAME: "Focus",
-  APP_TAGLINE: "Plan your focus time and breaks in one place.",
-  DEFAULT_THEME: "paper-light" as Theme,
+  APP_ID: "60",
+  APP_SLUG: "passgen",
+  APP_NAME: "Offline Passphrase & Entropy Lab",
+  APP_SHORT_NAME: "PassGen",
+  APP_TAGLINE: "Generate cryptographic WebCrypto diceware passphrases, API secrets, and audit password crack times offline.",
+  CATEGORY: "utilities",
+  DEFAULT_THEME: "terminal-dark" as Theme,
 };

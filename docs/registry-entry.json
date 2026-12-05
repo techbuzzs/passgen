@@ -1,0 +1,21 @@
+{
+  "id": "60",
+  "slug": "passgen",
+  "name": "Offline Passphrase & Entropy Lab",
+  "tagline": "Generate cryptographic WebCrypto diceware passphrases, API secrets, and audit password crack times offline.",
+  "category": "utilities",
+  "status": "incubating",
+  "hosting": "github-pages",
+  "primaryUrl": "https://passgen.004044.xyz",
+  "secondaryUrl": "https://passgen.004044.xyz",
+  "related": [
+    "35",
+    "59",
+    "70"
+  ],
+  "tags": [
+    "web",
+    "pwa",
+    "android"
+  ]
+}
